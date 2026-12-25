@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/Chinese-Character-Tracing/static/css/main.a67dcfe7.css",
+    "main.js": "/Chinese-Character-Tracing/static/js/main.d84fb2d5.js",
+    "static/js/206.864264a1.chunk.js": "/Chinese-Character-Tracing/static/js/206.864264a1.chunk.js",
+    "index.html": "/Chinese-Character-Tracing/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.a67dcfe7.css",
+    "static/js/main.d84fb2d5.js"
+  ]
+}
