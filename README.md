@@ -16,8 +16,6 @@ Trace a Chinese character stroke by stroke, watch how it is written, and hear ho
 
 I'm a designer, and I had never made a React app before this one. I built it in 2024 in about ten hours, with Claude for the first version and Cursor for the rest. Read how it went: [English](https://blog.yingyingz.com/p/leveraging-genai-to-build-a-chinese).
 
-Two years later, tracing came back as one of ten games in [Kindle kids games](https://github.com/yingyingzux/kindle-kids-games).
-
 ## Run it yourself
 
 ```sh
